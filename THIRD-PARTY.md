@@ -2,9 +2,11 @@
 
 Lomo 在播放时动态加载 libmpv、FFmpeg 等共享库，导出视频时单独启动随应用提供的 FFmpeg 命令行程序。Lomo 自有程序保留版权，第三方组件各自适用原许可。用户可以下载并使用本页发布的播放器。
 
-## Windows x64 预览版 1
+## Windows x64 预览版 2
 
-[Windows 第三方源码、构建配置和许可](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-Windows-x64-Third-Party-Sources.tar.gz) · [Windows 校验值](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-Windows-x64-SHA256SUMS.txt)
+[Windows 第三方源码、构建配置和许可](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-Windows-x64-Third-Party-Sources.tar.gz) · [Windows 校验值](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-Windows-x64-preview.2-SHA256SUMS.txt)
+
+本次仅更新 Lomo 主程序和说明。两次 Windows 预览版使用相同的第三方组件和源码归档。
 
 Windows 版在 `Engine` 目录中提供共享库和独立的 `ffmpeg.exe`、`ffprobe.exe`。播放器、导出和预览共用 FFmpeg 8.1.2 的动态库。完整声明见 `Resources\Notices\THIRD-PARTY.txt` 和同目录下的各项许可。字体在 `Resources\Fonts` 中。
 

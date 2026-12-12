@@ -7,7 +7,7 @@
 | 系统 | 下载应用 | 文件校验 |
 | --- | --- | --- |
 | Apple 芯片 Mac，macOS 14 或更高版本 | [下载 Mac 版 · 21.0 MB](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-macOS-arm64.zip) | [Mac SHA-256](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/SHA256SUMS.txt) |
-| Windows 10 / 11，Intel 或 AMD 64 位处理器 | [下载 Windows x64 预览版 1 · 23.4 MB](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-Windows-x64-preview.1.zip) | [Windows SHA-256](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-Windows-x64-SHA256SUMS.txt) |
+| Windows 10 / 11，Intel 或 AMD 64 位处理器 | [下载 Windows x64 预览版 2 · 23.4 MB](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-Windows-x64-preview.2.zip) | [Windows SHA-256](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-Windows-x64-preview.2-SHA256SUMS.txt) |
 
 只需下载对应系统的一个 ZIP。播放和导出组件都已内置，无需另装 FFmpeg、Python 或其他播放器。GitHub 的 **Code → Download ZIP** 只包含仓库文档。Mac 版不支持 Intel Mac。Windows 版已在 Windows 11 x64 真机测试。
 
@@ -20,6 +20,8 @@
 1. 右键点下载的 ZIP，选择“全部解压”，再打开解压后的文件夹。
 2. 双击 **Lomo.exe**，保留同目录的 **Engine** 和 **Resources** 文件夹。
 3. 阅读并确认协议后，拖入影片或按 **Ctrl+O** 选择文件。右键画面，选择“关于 Lomo 与用户协议”可重读协议。按 **F5** 可查看和自定义快捷键。
+
+**从旧版升级**　先退出 Lomo，把新版完整解压到一个新文件夹。若使用桌面快捷方式，请确认它指向新版的 `Lomo.exe`。同一账户下的快捷键、记忆点和进度可以继续使用。
 
 > **预览版说明**　Windows 版尚未做发行商数字签名。请从本仓库下载，并用上表中的 SHA-256 校验 ZIP。若文件校验不一致，请停止运行。完整使用说明在压缩包的 `使用说明.txt` 中。
 
