@@ -1,8 +1,8 @@
-# Lomo 0.2.13 使用的第三方组件
+# Lomo 0.2.14 使用的第三方组件
 
 Lomo 在播放时动态加载 libmpv、FFmpeg 等共享库，导出视频时单独启动随应用提供的 FFmpeg 命令行程序。Lomo 自有程序保留版权，第三方组件各自适用原许可。用户可以下载并使用本页发布的播放器。
 
-[下载第三方源码、构建配置和许可](https://github.com/Hhekla/Lomo/releases/download/v0.2.13/Lomo-0.2.13-Third-Party-Sources.tar.gz) · [查看本版发布记录](https://github.com/Hhekla/Lomo/releases/tag/v0.2.13)
+[下载第三方源码、构建配置和许可](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-Third-Party-Sources.tar.gz) · [查看本版发布记录](https://github.com/Hhekla/Lomo/releases/tag/v0.2.14)
 
 ## 播放用共享库
 

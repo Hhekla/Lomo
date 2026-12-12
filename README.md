@@ -2,12 +2,15 @@
 
 一款为 Mac 设计的本地影音播放器。可以给喜欢的片段起名，等下次打开同一集，直接跳回那一秒。
 
-## [下载 Lomo 0.2.13 · macOS · 21.0 MB](https://github.com/Hhekla/Lomo/releases/download/v0.2.13/Lomo-0.2.13-macOS-arm64.zip)
+## [下载 Lomo 0.2.14 · macOS · 21.0 MB](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-macOS-arm64.zip)
 
 **适用于 Apple 芯片 Mac，需 macOS 14 或更高版本。** 当前版本不支持 Intel Mac。
 
-1. 点击上方下载链接，解压后把 **Lomo.app** 拖到“应用程序”文件夹。
-2. 打开 Lomo，把影片拖进窗口，或按 **⌘O** 选择文件。
+下载前可查看 [Lomo 软件用户协议](LICENSE.txt) 和 [第三方许可](THIRD-PARTY.md)。除协议、适用法律或第三方许可证另有规定外，未经权利人书面授权，不得自行或借助 AI 通过逆向工程等方式提取、复制、复用 Lomo 专有代码，也不得擅自分发修改版。你仍可为自己使用而修改本程序，并为调试这些修改进行逆向工程。
+
+1. 下载上面的 ZIP，解压后将 **Lomo.app** 拖到“应用程序”文件夹。
+2. 第一次打开时，请阅读协议。勾选同意后点“同意并继续”，或选择“不同意并退出”。确认状态只保存在当前 Mac 账户，协议内容未变时无需重复确认。
+3. 把影片拖进窗口，或按 **⌘O** 选择文件。可以随时在 **Lomo → 关于 Lomo** 或 **Lomo → 软件用户协议** 中重读协议。
 
 从旧版升级时，先退出 Lomo，再用新版替换应用。原位置的影片可以继续使用已有记忆点。
 
@@ -39,6 +42,6 @@
 
 ## 下载与许可
 
-[发布记录](https://github.com/Hhekla/Lomo/releases/tag/v0.2.13) · [SHA-256 校验值](https://github.com/Hhekla/Lomo/releases/download/v0.2.13/SHA256SUMS.txt) · [第三方许可](THIRD-PARTY.md) · [第三方源码和构建资料](https://github.com/Hhekla/Lomo/releases/download/v0.2.13/Lomo-0.2.13-Third-Party-Sources.tar.gz)
+[发布记录](https://github.com/Hhekla/Lomo/releases/tag/v0.2.14) · [SHA-256 校验值](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/SHA256SUMS.txt) · [用户协议](LICENSE.txt) · [第三方许可](THIRD-PARTY.md) · [第三方源码和构建资料](https://github.com/Hhekla/Lomo/releases/download/v0.2.14/Lomo-0.2.14-Third-Party-Sources.tar.gz)
 
-本仓库用于分发应用和使用说明。Lomo 自有源码未公开。播放器使用 [FFmpeg](https://ffmpeg.org/) 和 libmpv 等第三方库，相关许可与源码随本版发布。
+本仓库用于分发应用、使用说明和许可文件。Lomo 自有源码未公开。播放器使用 [FFmpeg](https://ffmpeg.org/) 和 libmpv 等第三方库，相关许可与源码随本版发布。
