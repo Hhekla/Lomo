@@ -2,16 +2,24 @@
 
 一款为 Mac 设计的本地影音播放器。可以给喜欢的片段起名，等下次打开同一集，直接跳回那一秒。
 
-## [下载 Lomo 0.2.11 · macOS · 17.1 MB](https://github.com/Hhekla/Lomo/releases/download/v0.2.11/Lomo-0.2.11-macOS-arm64.zip)
+## [下载 Lomo 0.2.12 · macOS · 21.3 MB](https://github.com/Hhekla/Lomo/releases/download/v0.2.12/Lomo-0.2.12-macOS-arm64.zip)
 
 **适用于 Apple 芯片 Mac，需 macOS 14 或更高版本。** 当前版本不支持 Intel Mac。
 
 1. 点击上方下载链接，解压后把 **Lomo.app** 拖到“应用程序”文件夹。
 2. 打开 Lomo，把影片拖进窗口，或按 **⌘O** 选择文件。
 
-播放组件已内置，无需安装 FFmpeg、Python 或其他播放器。只需下载上面的一个 ZIP。GitHub 的 **Code → Download ZIP** 只包含说明文档。
+播放和片段导出组件已内置，无需安装 FFmpeg、Python 或其他播放器。只需下载上面的一个 ZIP。GitHub 的 **Code → Download ZIP** 只包含说明文档。
 
 > **首次打开**　本版采用本地签名，尚未通过 Apple 公证。如果 macOS 提示无法验证开发者，请先确认下载来源。确认信任后，可在“系统设置 → 隐私与安全性”中找到 Lomo，点按“仍要打开”。如果系统提示文件损坏或含恶意软件，请停止打开。[Apple 安全说明](https://support.apple.com/zh-cn/102445)
+
+## 把两个记忆点之间的视频存成 MP4
+
+播放到片段的起点和终点时各按一次 **P**，然后按 **⇧E** 导出。已有记忆点也能直接用。默认导出时间轴上最后两个记忆点之间的内容。
+
+- **更换区间**　按 **H**，在列表下方选择起点、终点，点“导出片段”。可以跨过中间的记忆点。右键画面也可以从“记忆点”菜单导出。
+- **找到文件**　导出在后台进行，可在记忆点列表查看进度或取消。完成后点“在访达中显示”，或直接打开“影片 → Lomo”（`~/Movies/Lomo/`）。文件名含记忆点名称和时间，同名时自动编号。
+- **画面和声音**　原视频保持不变。片段重新编码为 H.264 视频和 AAC 音频，保留当前选中的内置音轨。关闭音轨或原片无音轨时导出无声视频。界面、调色和独立字幕不会写入片段，原片已压入的字幕会保留。切点受帧率和编码影响，部分可播放的编码可能暂不支持导出。
 
 ## 常用操作
 
@@ -29,6 +37,6 @@
 
 ## 下载与许可
 
-[发布记录](https://github.com/Hhekla/Lomo/releases/tag/v0.2.11) · [SHA-256 校验值](https://github.com/Hhekla/Lomo/releases/download/v0.2.11/SHA256SUMS.txt) · [第三方许可](THIRD-PARTY.md) · [第三方源码和构建资料](https://github.com/Hhekla/Lomo/releases/download/v0.2.11/Lomo-0.2.11-Third-Party-Sources.tar.gz)
+[发布记录](https://github.com/Hhekla/Lomo/releases/tag/v0.2.12) · [SHA-256 校验值](https://github.com/Hhekla/Lomo/releases/download/v0.2.12/SHA256SUMS.txt) · [第三方许可](THIRD-PARTY.md) · [第三方源码和构建资料](https://github.com/Hhekla/Lomo/releases/download/v0.2.12/Lomo-0.2.12-Third-Party-Sources.tar.gz)
 
 本仓库用于分发应用和使用说明。Lomo 自有源码未公开。播放器使用 [FFmpeg](https://ffmpeg.org/) 和 libmpv 等第三方库，相关许可与源码随本版发布。
